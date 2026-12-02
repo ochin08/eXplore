@@ -875,14 +875,14 @@ def main():
             generate_report(records)
 
         elif choice == "7":
-
             if storage_writable:
-
                 if not save_records(records):
                     print("Unable to save records. Exit cancelled.")
                     continue
 
-            print("\nRecords saved successfully.")
+                print("\nRecords saved successfully.")
+            else:
+                print("\nExiting without modifying the damaged CSV file.")
 
             log_activity(
                 "EXIT",
@@ -892,7 +892,6 @@ def main():
 
             print("Thank you for using the system!")
             break
-
         else:
 
             print("Invalid menu choice. Please select 1-7.")
