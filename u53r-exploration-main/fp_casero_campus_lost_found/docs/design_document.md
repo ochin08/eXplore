@@ -32,6 +32,13 @@ This project aims to address the following problems:
 
 To address these problems, the project provides a menu-driven application that allows users to manage item records and preserve data using CSV file storage.
 
+System Users, Inputs, Outputs, and Rules
+
+- Users: Students and authorized campus personnel who need to manage lost and found item records.
+- Inputs: Item ID, item name, category, location, date reported, status, estimated value, and contact email.
+- Outputs: Displayed item records, search results, updated records, summary reports, and activity logs.
+- Rules: Each item must have a unique ID. Required fields must not be empty. Dates must be valid and follow the YYYY-MM-DD format. Status must be Lost, Found, or Claimed. Estimated values must be valid nonnegative numbers, while contact emails must follow the accepted email format when provided.
+
 
 2. Project Scope and Limitations
 
@@ -182,10 +189,189 @@ Aside from regular expressions, the application applies the following validation
 These rules help maintain consistent and reliable item records throughout the application.
 
 
+5. System Algorithm and Pseudocode
+
+5.1 Main Program Algorithm
+
+The main program controls the overall operation of the Campus Lost and Found System. It loads the saved records, displays the main menu, processes the user's selection, and continues running until the user chooses to exit.
+
+Pseudocode: Main Menu
+
+BEGIN
+
+    DISPLAY system title
+
+    LOAD item records from CSV file
+    CHECK if storage is writable
+
+    RECORD program start in activity log
+
+    IF storage is not writable THEN
+        DISPLAY read-only recovery warning
+    END IF
+
+    WHILE true DO
+
+        DISPLAY main menu:
+            1. Add New Item
+            2. View All Items
+            3. Search Items
+            4. Update Item
+            5. Delete Item
+            6. Generate Summary Report
+            7. Save and Exit
+
+        INPUT user's menu choice
+
+        IF choice is "1" THEN
+            CALL add_item()
+
+        ELSE IF choice is "2" THEN
+            CALL view_all_items()
+
+        ELSE IF choice is "3" THEN
+            CALL search_items()
+
+        ELSE IF choice is "4" THEN
+            CALL update_item()
+
+        ELSE IF choice is "5" THEN
+            CALL delete_item()
+
+        ELSE IF choice is "6" THEN
+            CALL generate_report()
+
+        ELSE IF choice is "7" THEN
+
+            IF storage is writable THEN
+                SAVE all records
+
+                IF saving fails THEN
+                    DISPLAY error message
+                    CONTINUE menu loop
+                END IF
+            END IF
+
+            RECORD program exit in activity log
+            DISPLAY exit message
+            BREAK loop
+
+        ELSE
+            DISPLAY invalid menu choice
+            CONTINUE menu loop
+        END IF
+
+    END WHILE
+
+END
+
+5.2 Add Item Algorithm
+
+The Add Item feature collects information from the user, validates the entered values, checks for duplicate item IDs, and saves the new record to the CSV file.
+
+Pseudocode: Add New Item
+
+BEGIN
+
+    DISPLAY Add New Item section
+
+    IF storage is not writable THEN
+        DISPLAY storage warning
+        RETURN
+    END IF
+
+    CREATE an empty item record
+
+    FOR each required and optional field DO
+        ASK user to enter the field value
+        STORE the input in the item record
+    END FOR
+
+    VALIDATE all field values
+
+    IF validation fails THEN
+        DISPLAY validation error
+        RETURN
+    END IF
+
+    FOR each existing record DO
+        IF existing item ID matches new item ID THEN
+            DISPLAY duplicate ID error
+            RETURN
+        END IF
+    END FOR
+
+    ADD new record to the records list
+
+    SAVE records to CSV file
+
+    IF saving fails THEN
+        REMOVE the newly added record
+        DISPLAY saving error
+        RETURN
+    END IF
+
+    RECORD ADD action in activity log
+
+    DISPLAY successful addition message
+
+END
+
+5.3 Search Item Algorithm
+
+The Search Items feature allows users to find records using a keyword. The search is case-insensitive and supports partial matches in the item name, category, location, and status fields.
+
+Pseudocode: Search Items
+
+BEGIN
+
+    DISPLAY Search Items section
+
+    ASK user to enter a search keyword
+    READ keyword
+    REMOVE unnecessary leading and trailing spaces
+    CONVERT keyword to lowercase
+
+    IF keyword is empty THEN
+        DISPLAY empty keyword warning
+        RETURN
+    END IF
+
+    CREATE an empty results list
+
+    FOR each record in the records list DO
+
+        CHECK item name, category, location, and status
+
+        IF keyword is found in any of these fields THEN
+            ADD record to results list
+        END IF
+
+    END FOR
+
+    IF results list is empty THEN
+        DISPLAY no matching records found
+    ELSE
+        DISPLAY number of matching records
+        DISPLAY matching records in a formatted table
+    END IF
+
+END
+
+5.4 Algorithm Description
+
+The system follows a menu-driven approach. The main program uses a loop to keep the application running while the user selects different operations. Each menu option calls a separate function responsible for performing a specific task.
+
+The Add Item feature ensures that new records follow the required validation rules and do not use an existing item ID. The Search Items feature makes it easier to locate records by checking selected fields without requiring an exact match.
+
+These algorithms help keep the program organized by separating the main menu from the individual record management operations.
+
+
 6. Main Program Flowchart
 
 The flowchart below shows the main program flow of the Campus Lost and Found System. It illustrates how the system loads records, displays the menu, processes user selections, handles invalid choices, and saves records before exiting.
 
+```mermaid
 flowchart TD
     A([Start]) --> B[Load records from CSV]
     B --> C[Check storage status]
@@ -226,25 +412,28 @@ flowchart TD
     U --> G
     T --> V[Display exit message]
     V --> W([End])
+```
 
 
 7. Function Table
 
 The Campus Lost and Found System is divided into several functions. Each function has a specific responsibility, such as validating records, handling CSV files, displaying information, and managing user operations.
 
-| Function Name            | Parameters                          | Return Value                                                   | Purpose                                                                                               |
-|--------------------------|-------------------------------------|----------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
-| "validate_record_data()" | "record"                            | Tuple: validation status, error message, and normalized record | Validates and normalizes all item record fields.                                                      |
-| "log_activity()"         | "action", "item_id=""", "*details"  | "True" if logging succeeds; otherwise "False"                  | Records timestamped system activities in the activity log.                                            |
-| "preserve_damaged_csv()" | None                                | Backup file path if successful; otherwise "None"               | Creates a backup of a damaged CSV file before recovery.                                               |
-| "load_records()"         | None                                | Tuple: records list and storage status ("True" or "False")     | Loads and validates item records from the CSV file.                                                   |
-| "save_records()"         | "records"                           | "True" if saving succeeds; otherwise "False"                   | Saves records to the CSV file using a temporary file and replacement.                                 |
-| "format_table()"         | "headers", "rows", "*column_widths" | Formatted table string                                         | Creates an aligned text table using the given headers, rows, and optional column widths.              |
-| "display_records()"      | "records"                           | None                                                           | Displays item records in an organized table with row numbers.                                         |
-| "add_item()"             | "records", "storage_writable=True"  | None                                                           | Collects, validates, and saves a new lost-and-found record.                                           |
-| "view_all_items()"       | "records"                           | None                                                           | Displays all available item records.                                                                  |
-| "search_items()"         | "records"                           | None                                                           | Searches records by item name, category, location, or status using case-insensitive partial matching. |
-| "update_item()"          | "records", "storage_writable=True"  | None                                                           | Finds and updates an existing item record after validation.                                           |
-| "delete_item()"          | "records", "storage_writable=True"  | None                                                           | Deletes an item record after user confirmation.                                                       |
-| "generate_report()"      | "records"                           | None                                                           | Generates summary statistics about the stored item records.                                           |
-| "main()"                 | None                                | None                                                           | Controls the main menu, calls the selected functions, and manages the program's execution.            |
+| Function Name          | Parameters                     | Return Value                                                   | Purpose                                                                                               |
+|------------------------|--------------------------------|----------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| validate_record_data() | record                         | Tuple: validation status, error message, and normalized record | Validates and normalizes all item record fields.                                                      |
+| log_activity()         | action, item_id="", *details      | True if logging succeeds; otherwise False                      | Records timestamped system activities in the activity log.                                            |
+| preserve_damaged_csv() | None                           | Backup file path if successful; otherwise None                 | Creates a backup of a damaged CSV file before recovery.                                               |
+| load_records()         | None                           | Tuple: records list and storage status (True or False)         | Loads and validates item records from the CSV file.                                                   |
+| save_records()         | records                        | True if saving succeeds; otherwise False                       | Saves records to the CSV file using a temporary file and replacement.                                 |
+| format_table()         | headers, rows, column_widths   | Formatted table string                                         | Creates an aligned text table using the given headers, rows, and optional column widths.              |
+| display_records()      | records                        | None                                                           | Displays item records in an organized table with row numbers.                                         |
+| add_item()             | records, storage_writable=True | None                                                           | Collects, validates, and saves a new lost-and-found record.                                           |
+| view_all_items()       | records                        | None                                                           | Displays all available item records.                                                                  |
+| search_items()         | records                        | None                                                           | Searches records by item name, category, location, or status using case-insensitive partial matching. |
+| update_item()          | records, storage_writable=True | None                                                           | Finds and updates an existing item record after validation.                                           |
+| delete_item()          | records, storage_writable=True | None                                                           | Deletes an item record after user confirmation.                                                       |
+| generate_report()      | records                        | None                                                           | Generates summary statistics about the stored item records.                                           |
+| main()                 | None                           | None                                                           | Controls the main menu, calls the selected functions, and manages the program's execution.            |
+
+

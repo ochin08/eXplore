@@ -1,31 +1,107 @@
-Development Log
+Development Log – Campus Lost and Found System
 
-M1: Project Planning and Design
+Entry 1 – October 8, 2026
 
-Date: October 28, 2026
-Milestone: M1, Project Design
-Project Title: Campus Lost and Found System
+Milestone 1: Project Planning and Data Design
 
-Work Completed
+1. What did I build or decide?
+I selected the Campus Lost and Found System as my programming project. I identified the problem of misplaced belongings on campus and planned a system that could organize lost and found item records.
 
-I selected the Campus Lost and Found System as my Fundamentals of Programming project. I identified the problem of organizing records of lost and found belongings within the campus. I also identified the target users, inputs, outputs, and the main purpose of the application.
+2. What problem or error did I encounter?
+I needed to determine which information should be included in each item record and which features would be necessary for the system.
 
-I designed eight record fields: item ID, item name, category, location, report date, status, estimated value, and contact email. I also established initial validation rules for item IDs, email addresses, dates, numeric values, and item statuses.
+3. How did I find and fix it?
+I identified the essential record fields, including Item ID, Item Name, Category, Location, Date Reported, Status, Estimated Value, and Contact Email.
 
-Decisions and Reasons
+4. What did I learn or what is my next step?
+I learned that proper planning and data organization are important before writing the program. My next step was to prepare the system design and pseudocode.
 
-I chose a menu-driven Python console application because it is appropriate for my current programming level and allows me to practice fundamental programming concepts. I chose CSV for record storage because it is suitable for structured text data and can be handled using Python's built-in "csv" module.
+---
 
-I made the estimated value and contact email optional because these details may not always be available or necessary. I selected SDG 11, Sustainable Cities and Communities, as the project's related Sustainable Development Goal because the application aims to support a more organized campus community process.
+Entry 2 – October 20, 2026
 
-Problems or Questions
+Milestone 2: System Design
 
-One design consideration was deciding which fields should be required and which should be optional. I addressed this by making the core item details required while allowing the estimated value and contact email to be omitted when unknown or unnecessary.
+1. What did I build or decide?
+I prepared the system's menu structure, planned its main functions, and created pseudocode for the main program and selected features.
 
-Lessons Learned
+2. What problem or error did I encounter?
+I found it challenging to organize the program flow and determine how the different features would work together.
 
-I learned that project planning involves identifying the problem, users, data fields, and validation rules before writing the program. A clear design can help make implementation, testing, and code explanation easier.
+3. How did I find and fix it?
+I divided the system into separate functions for adding, viewing, searching, updating, deleting, and generating reports.
 
-Next Steps
+4. What did I learn or what is my next step?
+I learned that using functions makes a program easier to organize, understand, and maintain. My next step was to begin implementing the program in Python.
 
-My next milestone is to prepare the pseudocode and flowchart for the main menu and selected features. After that, I will begin building and testing a small CSV prototype.
+---
+
+Entry 3 – November 3, 2026
+
+Milestone 2: Initial Programming and File Handling
+
+1. What did I build or decide?
+I started implementing the program using Python and prepared CSV files for storing item records and maintaining an activity log.
+
+2. What problem or error did I encounter?
+I needed to make sure that item records would remain saved even after the program was closed.
+
+3. How did I find and fix it?
+I implemented CSV reading and writing using Python's "csv" module and file handling with "with" statements.
+
+4. What did I learn or what is my next step?
+I learned how file handling allows a program to store and retrieve information permanently. My next step was to complete the system's main features.
+
+---
+
+Entry 4 – November 15, 2026
+
+Milestone 3: Feature Implementation
+
+1. What did I build or decide?
+I continued implementing the main features, including adding, viewing, searching, updating, deleting records, and generating summary reports.
+
+2. What problem or error did I encounter?
+I needed to ensure that the system would not accept invalid information and that records would be properly identified.
+
+3. How did I find and fix it?
+I added input validation for fields such as Item ID, date, status, estimated value, and contact email. I also used regular expressions to validate selected inputs.
+
+4. What did I learn or what is my next step?
+I learned that input validation helps maintain accurate and consistent records. My next step was to improve error handling and test the system.
+
+---
+
+Entry 5 – November 27, 2026
+
+Milestone 3: Testing and Error Handling
+
+1. What did I build or decide?
+I improved the system's error handling and tested its main functions using different valid and invalid inputs.
+
+2. What problem or error did I encounter?
+I needed to handle situations where the CSV data file was missing or damaged without causing the program to terminate unexpectedly.
+
+3. How did I find and fix it?
+I implemented exception handling and additional file-recovery measures. I also improved the saving process to reduce the risk of losing existing records.
+
+4. What did I learn or what is my next step?
+I learned that testing unusual situations is important, not just testing normal operations. My next step was to complete the documentation and final testing.
+
+---
+
+Entry 6 – December 3, 2026
+
+Milestone 4: Finalization and Documentation
+
+1. What did I build or decide?
+I completed the main program features and prepared the README, Design Document, and Test Plan.
+
+2. What problem or error did I encounter?
+I needed to make sure that the documentation matched the actual program and that the project files were properly organized.
+
+3. How did I find and fix it?
+I reviewed the project files, checked the program's menu options, executed the test cases, and organized the required files into the appropriate folders.
+
+4. What did I learn or what is my next step?
+I learned that completing a programming project involves more than writing code. Proper testing, documentation, organization, and understanding the program are also important. My next step is to perform the final review and prepare the project for submission and defense.
