@@ -81,19 +81,25 @@ Install Python 3.12 or a newer compatible version.
 
 Verify the installation:
 
-```python --version```
+```
+python --version
+```
 
 Step 2: Open the Project Directory
 
 Open a terminal or command prompt and navigate to the project folder:
 
-```cd fp_casero_campus_lost_found```
+```
+cd fp_casero_campus_lost_found
+```
 
 Step 3: Run the Program
 
 Execute the main Python file:
 
-```python main.py```
+```
+python main.py
+``` 
 
 No additional package installation is necessary.
 
