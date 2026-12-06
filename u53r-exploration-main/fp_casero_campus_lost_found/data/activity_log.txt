@@ -1,42 +1,6 @@
-[2026-11-27 12:11:34] START | Item ID:  | Loaded 0 record(s)
-[2026-11-27 12:14:09] EXIT | Item ID:  | Program closed normally
-[2026-11-27 12:22:09] START | Item ID:  | Loaded 10 record(s)
-[2026-11-27 12:23:15] EXIT | Item ID:  | Program closed normally
-[2026-11-27 12:23:27] START | Item ID:  | Loaded 10 record(s)
-[2026-11-27 12:26:37] EXIT | Item ID:  | Program closed normally
-[2026-11-27 12:27:16] START | Item ID:  | Loaded 10 record(s)
-[2026-11-27 12:29:21] ADD | Item ID: ITM-0011 | Blue Shoes | Court
-[2026-11-27 12:31:43] UPDATE | Item ID: ITM-0011 | Status | Found
-[2026-11-27 12:33:04] DELETE | Item ID: ITM-0011 | Blue Shoes
-[2026-11-27 12:33:52] EXIT | Item ID:  | Program closed normally
-[2026-11-27 13:03:28] START | Item ID:  | Loaded 10 record(s)
-[2026-11-27 13:05:09] EXIT | Item ID:  | Program closed normally
-[2026-11-27 13:05:22] START | Item ID:  | Loaded 10 record(s)
-[2026-11-27 13:05:46] EXIT | Item ID:  | Program closed normally
-[2026-12-01 20:47:54] START | Item ID:  | Loaded 10 record(s)
-[2026-12-01 20:49:10] EXIT | Item ID:  | Program closed normally
-[2026-12-01 21:23:40] START | Item ID:  | Loaded 10 record(s)
-[2026-12-01 21:27:13] EXIT | Item ID:  | Program interrupted
-[2026-12-01 21:27:25] START | Item ID:  | Loaded 10 record(s)
-[2026-12-01 21:32:39] EXIT | Item ID:  | Program closed normally
-[2026-12-01 21:32:49] START | Item ID:  | Loaded 10 record(s)
-[2026-12-02 12:20:25] START | Item ID:  | Loaded 10 record(s)
-[2026-12-02 12:27:53] ADD | Item ID: ITM-0011 | SHOES | Library
-[2026-12-02 12:28:05] EXIT | Item ID:  | Program closed normally
-[2026-12-02 12:28:24] START | Item ID:  | Loaded 11 record(s)
-[2026-12-02 12:50:17] EXIT | Item ID:  | Program closed normally
-[2026-12-02 13:06:20] START | Item ID:  | Loaded 11 record(s)
-[2026-12-02 13:06:24] EXIT | Item ID:  | Program closed normally
-[2026-12-02 15:10:52] START | Item ID:  | Loaded 11 record(s)
-[2026-12-02 15:11:17] EXIT | Item ID:  | Program interrupted
-[2026-12-02 15:11:23] START | Item ID:  | Loaded 11 record(s)
-[2026-12-02 15:19:20] EXIT | Item ID:  | Program closed normally
-[2026-12-02 20:06:59] START | Item ID:  | Loaded 11 record(s)
-[2026-12-02 20:07:19] EXIT | Item ID:  | Program closed normally
-[2026-12-03 14:16:20] START | Item ID:  | Loaded 11 record(s)
-[2026-12-03 14:25:22] ADD | Item ID: ITM-0099 | Black Umbrella | Library
-[2026-12-03 14:28:32] EXIT | Item ID:  | Program closed normally
-[2026-12-03 14:28:46] START | Item ID:  | Loaded 12 record(s)
-[2026-12-03 14:30:46] EXIT | Item ID:  | Program closed normally
-[2026-12-03 14:30:58] START | Item ID:  | Loaded 12 record(s)
-[2026-12-03 14:40:37] EXIT | Item ID:  | Program closed normally
+[2026-12-06 08:45:45] START | Item ID:  | Loaded 10 record(s)
+[2026-12-06 08:46:44] ADD | Item ID: ITM-0011 | cellphone | library
+[2026-12-06 08:49:05] UPDATE | Item ID: ITM-0011 | Location | Court
+[2026-12-06 08:52:56] DELETE | Item ID: ITM-0010 | Red Pencil Case
+[2026-12-06 09:01:43] EXIT | Item ID:  | Program closed normally
+[2026-12-06 09:02:01] START | Item ID:  | Loaded 10 record(s)
