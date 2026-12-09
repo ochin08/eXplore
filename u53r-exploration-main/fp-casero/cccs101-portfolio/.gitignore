@@ -1,0 +1,8 @@
+
+# macOS and Windows system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Personal editor settings
+.vscode/

@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Contact Ramil through the e-portfolio contact form, email, or GitHub profile.">
+
+    <title>Contact | RAMIL.</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- SKIP NAVIGATION -->
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
+
+
+    <!-- WEBSITE HEADER -->
+    <header>
+
+        <div class="logo">
+            <a href="index.html">RAMIL<span>.</span></a>
+        </div>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+
+                <li>
+                    <a href="projects.html">Projects</a>
+                </li>
+
+                <li>
+                    <a href="domains.html">Domains</a>
+                </li>
+
+                <li>
+                    <a href="reflections.html">Reflections</a>
+                </li>
+
+                <li>
+                    <a href="contact.html"
+                       class="active"
+                       aria-current="page">
+                        Contact
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main id="main-content">
+
+
+        <!-- PAGE INTRODUCTION -->
+        <section>
+
+            <p class="hero-label">
+                LET'S CONNECT
+            </p>
+
+            <h1>Contact Me</h1>
+
+            <p>
+                Thank you for visiting my e-portfolio.
+                If you have questions, feedback, or opportunities
+                to share, feel free to get in touch with me.
+            </p>
+
+        </section>
+
+
+
+        <!-- CONTACT FORM -->
+        <section aria-labelledby="contact-form-heading">
+
+            <h2 id="contact-form-heading">
+                Send Me a Message
+            </h2>
+
+            <div class="card">
+
+                <form id="contact-form">
+
+                    <div>
+                        <label for="full-name">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="full-name"
+                            name="full-name"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required
+                        >
+                    </div>
+
+
+                    <div>
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email address"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+
+
+                    <div>
+                        <label for="message">
+                            Message
+                        </label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            placeholder="Write your message here..."
+                            required
+                        ></textarea>
+                    </div>
+
+
+                    <button type="submit" class="btn">
+                        Send Message
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- OTHER CONTACT INFORMATION -->
+        <aside class="quick-facts"
+               aria-labelledby="other-contact-heading">
+
+            <h2 id="other-contact-heading">
+                Other Ways to Connect
+            </h2>
+
+            <p>
+                You can also find me through the following platforms:
+            </p>
+
+            <ul>
+
+                <li>
+                    <strong>Email:</strong>
+                    <a href="mailto:ramilzkieb@gmail.com">
+                        ramilzkieb@gmail.com
+                    </a>
+                </li>
+
+                <li>
+                    <strong>GitHub:</strong>
+                    <a
+                        href="https://github.com/ochin08"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        github.com/ochin08
+                    </a>
+                </li>
+
+            </ul>
+
+        </aside>
+
+
+    </main>
+
+
+
+    <!-- WEBSITE FOOTER -->
+    <footer>
+
+        <p>
+            &copy; 2026 Ramil's E-Portfolio.
+            Built with HTML and CSS.
+        </p>
+
+    </footer>
+
+<script>
+    const contactForm = document.getElementById("contact-form");
+
+    contactForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        alert("Thank you! Your message has been received for this demo.");
+
+        contactForm.reset();
+    });
+</script>
+
+</body>
+
+</html>
