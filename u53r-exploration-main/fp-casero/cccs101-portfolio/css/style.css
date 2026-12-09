@@ -588,3 +588,22 @@ footer p {
         max-width: 240px;
     }
 }
+
+
+/* Accessible responsive table wrapper */
+.table-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+    margin: 1.5rem 0;
+}
+
+.table-scroll table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+}
+
+.table-scroll:focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 4px;
+}

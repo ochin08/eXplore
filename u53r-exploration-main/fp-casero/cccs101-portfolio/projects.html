@@ -1,0 +1,546 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Programming projects, algorithms, and technical activities by a Computer Science student.">
+    <title>Projects | RAMIL.</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
+
+    <header>
+        <div class="logo">
+            <a href="index.html">RAMIL<span>.</span></a>
+        </div>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+                <li><a href="domains.html">Domains</a></li>
+                <li><a href="reflections.html">Reflections</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <!-- PAGE INTRODUCTION -->
+        <section class="page-header">
+            <p class="hero-label">MY WORK AND EXPERIMENTS</p>
+            <h1>Projects</h1>
+            <p>
+                A collection of programming projects, algorithms,
+                and technical activities that reflect my learning
+                and exploration in computing.
+            </p>
+        </section>
+
+
+        <!-- SECTION 1: COMPUTATIONAL THINKING -->
+        <section class="artifacts-section"
+            id="computational-thinking"
+            aria-labelledby="computational-heading">
+
+            <h2 id="computational-heading">Computational Thinking</h2>
+
+            <div class="cards-grid">
+
+                <!-- ARTIFACT 1: PSEUDOCODE -->
+                <article class="card">
+
+                    <p class="artifact-meta">
+                        CS1B | Algorithm Design | Pseudocode and problem decomposition
+                    </p>
+
+                    <h3>Main Menu Algorithm – Campus Lost and Found System</h3>
+
+                    <p>
+                        This pseudocode presents the planned main menu
+                        workflow of my Campus Lost and Found System.
+                        It describes how the system loads records,
+                        displays menu options, and processes user choices.
+                    </p>
+
+                    <figure>
+                        <img
+                            src="assets/images/campus-lost-found-pseudocode.png"
+                            alt="Pseudocode showing the main menu algorithm of the Campus Lost and Found System"
+                            width="1200"
+                            height="675"
+                            loading="lazy"
+                        >
+                        <figcaption>
+                            Original pseudocode created for my
+                            Campus Lost and Found System.
+                        </figcaption>
+                    </figure>
+
+                    <h4>Algorithm in Text</h4>
+
+                    <pre><code>BEGIN
+
+    DISPLAY system title
+    LOAD item records from CSV file
+    CHECK if storage is writable
+    RECORD program start in activity log
+
+    IF storage is not writable THEN
+        DISPLAY read-only warning
+    END IF
+
+    WHILE true DO
+
+        DISPLAY main menu:
+            1. Add New Item
+            2. View All Items
+            3. Search Items
+            4. Update Item
+            5. Delete Item
+            6. Generate Summary Report
+            7. Save and Exit
+
+        INPUT user's menu choice
+
+        IF choice is "1" THEN
+            CALL add_item()
+
+        ELSE IF choice is "2" THEN
+            CALL view_all_items()
+
+        ELSE IF choice is "3" THEN
+            CALL search_items()
+
+        ELSE IF choice is "4" THEN
+            CALL update_item()
+
+        ELSE IF choice is "5" THEN
+            CALL delete_item()
+
+        ELSE IF choice is "6" THEN
+            CALL generate_report()
+
+        ELSE IF choice is "7" THEN
+
+            IF storage is writable THEN
+                SAVE all records
+
+                IF saving is successful THEN
+                    RECORD exit activity
+                    DISPLAY exit message
+                    BREAK
+                ELSE
+                    DISPLAY save error
+                    CANCEL exit
+                    RETURN to main menu
+                END IF
+
+            ELSE
+                RECORD exit activity
+                DISPLAY exit message
+                BREAK
+            END IF
+
+        ELSE
+            DISPLAY invalid choice message
+            RETURN TO MAIN MENU
+        END IF
+
+    END WHILE
+
+END</code></pre>
+
+                    <h4>What I Did</h4>
+                    <p>
+                        I designed the main menu algorithm and organized
+                        the system operations using conditional statements,
+                        loops, and function calls. I also planned how
+                        the program would load and save records.
+                    </p>
+
+                    <h4>What I Learned</h4>
+                    <p>
+                        I learned how to organize a program's workflow
+                        through pseudocode. I also practiced using
+                        selection, iteration, and function decomposition
+                        when planning a system.
+                    </p>
+
+                    <p>
+                        <strong>Skills Shown:</strong>
+                        Algorithm design, pseudocode writing,
+                        logical thinking, and problem decomposition.
+                    </p>
+
+                </article>
+
+
+                <!-- ARTIFACT 2: FLOWCHART -->
+                <article class="card">
+
+                    <p class="artifact-meta">
+                        CS1B | Algorithm Design | Flowchart and logic visualization
+                    </p>
+
+                    <h3>Main Menu Flowchart – Campus Lost and Found System</h3>
+
+                    <p>
+                        This flowchart visually represents the main menu
+                        algorithm of my Campus Lost and Found System.
+                        It illustrates the program's sequence, menu
+                        decisions, storage checks, and exit process.
+                    </p>
+
+                    <figure>
+                        <img
+                            src="assets/images/campus-lost-found-flowchart.png"
+                            alt="Flowchart showing record loading, storage checks, menu options, saving process, and program exit"
+                            width="1200"
+                            height="675"
+                            loading="lazy"
+                        >
+                        <figcaption>
+                            Main menu flowchart created using Mermaid.
+                        </figcaption>
+                    </figure>
+
+                    <h4>What I Did</h4>
+                    <p>
+                        I converted my main menu algorithm into a flowchart.
+                        I used process symbols, decision branches, and
+                        directional arrows to show how the system handles
+                        menu selections, storage conditions, and program exit.
+                    </p>
+
+                    <h4>What I Learned</h4>
+                    <p>
+                        I learned how to represent program logic visually
+                        and show the relationships between processes
+                        and decisions. Creating the flowchart also helped
+                        me understand the system's execution sequence.
+                    </p>
+
+                    <p>
+                        <strong>Skills Shown:</strong>
+                        Flowchart creation, process visualization,
+                        decision analysis, and logical sequencing.
+                    </p>
+
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- SECTION 2: SYSTEMS AND CLI -->
+        <section class="artifacts-section"
+            id="systems-cli"
+            aria-labelledby="systems-heading">
+
+            <h2 id="systems-heading">Systems &amp; CLI</h2>
+
+            <div class="cards-grid">
+
+                <!-- ARTIFACT 3: SAHOD COMPUTER -->
+                <article class="card">
+
+                    <p class="artifact-meta">
+                        Python | Personal Project | Programming and command-line development
+                    </p>
+
+                    <h3>SAHOD COMPUTER</h3>
+
+                    <p>
+                        A personal Python project that simulates a basic
+                        payroll process. It accepts employee information,
+                        calculates basic pay and overtime, and processes
+                        SSS, Pag-IBIG, and PhilHealth deductions to determine
+                        the net pay.
+                    </p>
+
+                    <h4>Key Features</h4>
+                    <ul>
+                        <li>Employee information input</li>
+                        <li>Basic salary computation</li>
+                        <li>Overtime calculation</li>
+                        <li>Salary deduction processing</li>
+                        <li>Net pay computation</li>
+                    </ul>
+
+                    <h4>Concepts Applied</h4>
+                    <p>
+                        Variables, functions, user input, conditional
+                        statements, and arithmetic operations.
+                    </p>
+
+                    <figure>
+                        <img
+                            src="assets/images/sahod-computer-code.png"
+                            alt="Python source code of the SAHOD COMPUTER payroll project"
+                            width="1200"
+                            height="675"
+                            loading="lazy"
+                        >
+                        <figcaption>
+                            Source code of the SAHOD COMPUTER project.
+                        </figcaption>
+                    </figure>
+
+                    <figure>
+                        <img
+                            src="assets/images/sahod-computer-output.png"
+                            alt="Terminal output showing a sample payroll calculation"
+                            width="1200"
+                            height="675"
+                            loading="lazy"
+                        >
+                        <figcaption>
+                            Sample output from a program run.
+                        </figcaption>
+                    </figure>
+
+                    <h4>What I Did</h4>
+                    <p>
+                        I independently developed a Python program that
+                        accepts employee details, calculates salary,
+                        processes overtime, and subtracts selected
+                        deductions to produce the net pay.
+                    </p>
+
+                    <h4>What I Learned</h4>
+                    <p>
+                        I practiced using Python variables, input,
+                        conditional statements, functions, and arithmetic
+                        operations. I also learned how to test a
+                        command-line program using sample inputs.
+                    </p>
+
+                    <p>
+                        <strong>Skills Shown:</strong>
+                        Python programming, problem-solving,
+                        arithmetic operations, and command-line development.
+                    </p>
+
+                    <p class="artifact-note">
+                        Developed independently as a personal
+                        programming exercise.
+                    </p>
+
+                </article>
+
+
+                <!-- ARTIFACT 4: LINUX CLI -->
+                <article class="card">
+
+                    <p class="artifact-meta">
+                        Linux Terminal Practical Activity | Command-line work | Linux CLI and file management
+                    </p>
+
+                    <h3>Linux Command-Line Exploration and File Management</h3>
+
+                    <p>
+                        A practical Linux terminal activity demonstrating
+                        basic command-line operations, file management,
+                        and network interface inspection.
+                    </p>
+
+                    <figure>
+                        <img
+                            src="assets/images/linux-cli-exploration.png"
+                            alt="Linux terminal showing network inspection, directory navigation, user identification, and file management commands"
+                            width="1200"
+                            height="675"
+                            loading="lazy"
+                        >
+                        <figcaption>
+                            Linux terminal commands and their actual outputs.
+                        </figcaption>
+                    </figure>
+
+                    <h4>Commands Used</h4>
+                    <ul>
+                        <li><code>ip a</code> – inspect network interfaces</li>
+                        <li><code>pwd</code> – display the current directory</li>
+                        <li><code>whoami</code> – identify the current user</li>
+                        <li><code>ls</code> – list files and directories</li>
+                        <li><code>cd</code> – navigate directories</li>
+                        <li><code>cp</code> – copy files</li>
+                    </ul>
+
+                    <h4>What I Did</h4>
+                    <p>
+                        I used Linux terminal commands to inspect network
+                        interfaces, identify my current user and working
+                        directory, list files, navigate between directories,
+                        and copy a file.
+                    </p>
+
+                    <h4>What I Learned</h4>
+                    <p>
+                        I learned how command-line tools help users inspect
+                        system information and manage files efficiently
+                        without relying entirely on a graphical interface.
+                    </p>
+
+                    <p>
+                        <strong>Skills Shown:</strong>
+                        Linux CLI, directory navigation, file management,
+                        and basic network inspection.
+                    </p>
+
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- SECTION 3: NETWORKING AND SECURITY -->
+        <section class="artifacts-section"
+            id="networking-security"
+            aria-labelledby="security-heading">
+
+            <h2 id="security-heading">Networking &amp; Security</h2>
+
+            <div class="cards-grid">
+
+                <!-- ARTIFACT 5: EVIL TWIN LAB -->
+                <article class="card">
+
+                    <p class="artifact-meta">
+                        Authorized Wireless Security Lab | Security simulation | Wireless security and testing
+                    </p>
+
+                    <h3>Wireless Network Security – Evil Twin Simulation</h3>
+
+                    <p>
+                        An authorized wireless security lab using Airgeddon
+                        to explore an Evil Twin simulation in my own test network.
+                    </p>
+
+                    <figure>
+                        <img
+                            src="assets/images/evil-twin-setup.webp"
+                            alt="Airgeddon wireless security testing environment showing the lab setup"
+                            width="1200"
+                            height="675"
+                            loading="lazy"
+                        >
+                        <figcaption>
+                            Airgeddon test environment setup.
+                        </figcaption>
+                    </figure>
+
+                    <figure>
+                        <img
+                            src="assets/images/evil-twin-test-result.webp"
+                            alt="Redacted screenshot documenting the wireless security simulation result"
+                            width="1200"
+                            height="675"
+                            loading="lazy"
+                        >
+                        <figcaption>
+                            Redacted simulation result.
+                        </figcaption>
+                    </figure>
+
+                    <h4>What I Did</h4>
+                    <p>
+                        I conducted an Evil Twin simulation using Airgeddon
+                        on my own wireless network. I observed the testing
+                        environment and documented the results.
+                    </p>
+
+                    <h4>What I Learned</h4>
+                    <p>
+                        I learned how Evil Twin attacks demonstrate wireless
+                        security risks and why users should verify access
+                        points before connecting to Wi-Fi networks.
+                    </p>
+
+                    <p>
+                        <strong>Skills Shown:</strong>
+                        Linux, Airgeddon, wireless security concepts,
+                        and security testing.
+                    </p>
+
+                </article>
+
+
+                <!-- ARTIFACT 6: WAVEMON -->
+                <article class="card">
+
+                    <p class="artifact-meta">
+                        Linux Wireless Monitoring Activity | Network monitoring | Wireless analysis and Linux tools
+                    </p>
+
+                    <h3>Wireless Network Monitoring Using Wavemon</h3>
+
+                    <p>
+                        A practical wireless monitoring activity using
+                        Wavemon in Kali Linux to observe wireless interface
+                        statistics and connection information.
+                    </p>
+
+                    <figure>
+                        <img
+                            src="assets/images/wavemon-wireless-monitoring.png"
+                            alt="Wavemon terminal interface displaying wireless link quality, signal level, packet counts, frequency, and connection details"
+                            width="1200"
+                            height="675"
+                            loading="lazy"
+                        >
+                        <figcaption>
+                            Wireless interface statistics displayed by Wavemon.
+                        </figcaption>
+                    </figure>
+
+                    <h4>Information Observed</h4>
+                    <ul>
+                        <li>Link quality and signal level</li>
+                        <li>Received and transmitted packet counts</li>
+                        <li>Wireless frequency and channel</li>
+                        <li>Connection mode and bitrate</li>
+                    </ul>
+
+                    <h4>What I Did</h4>
+                    <p>
+                        I used Wavemon in Kali Linux to monitor my wireless
+                        network interface. I examined the displayed link
+                        quality, signal strength, packet counts, frequency,
+                        channel, and connection information.
+                    </p>
+
+                    <h4>What I Learned</h4>
+                    <p>
+                        I learned how to interpret basic wireless network
+                        statistics and how signal strength and link quality
+                        can help assess a Wi-Fi connection.
+                    </p>
+
+                    <p>
+                        <strong>Skills Shown:</strong>
+                        Wireless monitoring, signal analysis,
+                        network interface inspection, and Linux tools.
+                    </p>
+
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 RAMIL. Built with HTML and CSS.</p>
+    </footer>
+
+</body>
+</html>
