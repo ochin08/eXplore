@@ -30,4 +30,4 @@ https://github.com/ochin08/eXplore
 
 ## Live Website
 
-[Add your verified GitHub Pages URL here after deployment.]
+https://ochin08.github.io/eXplore/
