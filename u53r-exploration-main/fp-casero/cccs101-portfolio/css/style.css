@@ -607,3 +607,30 @@ footer p {
     outline: 3px solid var(--color-focus);
     outline-offset: 4px;
 }
+
+
+/* 17. INTERACTIVE ELEMENT ACCESSIBILITY */
+
+a,
+button,
+input,
+textarea {
+    -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 4px;
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+button,
+.btn {
+    cursor: pointer;
+}
