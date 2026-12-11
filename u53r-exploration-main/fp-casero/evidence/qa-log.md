@@ -38,20 +38,20 @@ Tool: W3C CSS Validator
 
 **Standard:** WCAG 2.2 Level AA
 
-| Test                    | Result  | Notes                                                    |
-|-------------------------|---------|----------------------------------------------------------|
-| Keyboard navigation     | Passed  | Interactive elements can be accessed using the keyboard. |
-| Visible focus indicator | Passed  | Focus indicator is visible during keyboard navigation.   |
-| Skip navigation link    | Passed  | Skip link moves focus to the main content.               |
-| Button functionality    | Passed  | Buttons perform their intended actions.                  |
-| Navigation links        | Passed  | Navigation links open the corresponding pages.           |
-| Image alternative text  | Pending | To be reviewed.                                          |
-| Heading structure       | Pending | To be reviewed.                                          |
-| Form labels             | Pending | To be reviewed.                                          |
-| Color contrast          | Pending | To be checked.                                           |
-| Focus not obscured      | Pending | To be tested.                                            |
-| Target size             | Pending | To be checked.                                           |
+| Test                    | Result | Notes                                                    |
+|-------------------------|--------|----------------------------------------------------------|
+| Keyboard navigation     | Passed | Interactive elements can be accessed using the keyboard. |
+| Visible focus indicator | Passed | Focus indicator is visible during keyboard navigation.   |
+| Skip navigation link    | Passed | Skip link moves focus to the main content.               |
+| Button functionality    | Passed | Buttons perform their intended actions.                  |
+| Navigation links        | Passed | Navigation links open the corresponding pages.           |
+| Image alternative text  | Passed | Images checked for appropriate alternative text.         |
+| Heading structure       | Passed | Heading hierarchy reviewed and verified.                 |
+| Form labels             | Passed | Form fields checked for properly associated labels.      |
+| Color contrast          | Passed | Text and background contrast verified.                   |
+| Focus not obscured      | Passed | Keyboard focus remains visible and unobstructed.         |
+| Target size             | Passed | Interactive elements checked for adequate target size.   |
 
 ## 5. Bug Report and Resolution Log
 
-No confirmed accessibility bugs have been recorded so far. Additional accessibility checks are still pending.
+o accessibility or functional bugs were identified during the completed quality assurance testing. All reviewed checks passed, and no unresolved bugs remain.
